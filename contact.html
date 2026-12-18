@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Apex Devices</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">Apex Devices</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+  <section>
+    <h2>Get in Touch</h2>
+    <p class="subtitle">Questions about a product, order, or partnership? We'd love to hear from you.</p>
+    <div class="contact-container">
+      <form onsubmit="event.preventDefault(); alert('Thank you! Your message has been received.\\n\\nDemo form — no data is actually sent.'); this.reset();">
+        <div class="form-group"><label>Full Name</label><input type="text" required placeholder="Jane Smith"></div>
+        <div class="form-group"><label>Email Address</label><input type="email" required placeholder="jane@example.com"></div>
+        <div class="form-group"><label>Subject</label><select><option>Product Inquiry</option><option>Order Support</option><option>Warranty</option><option>General Question</option></select></div>
+        <div class="form-group"><label>Message</label><textarea required placeholder="How can we help you?"></textarea></div>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <div style="margin-top:2.5rem; text-align:center; color:#64748b;">
+        <p><strong>Email:</strong> hello@apexdevices.com</p>
+        <p><strong>Phone:</strong> (555) 123-4567</p>
+        <p><strong>Hours:</strong> Mon–Fri, 9am–6pm EST</p>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <p>&copy; 2026 Apex Devices. All rights reserved.</p>
+    <p style="margin-top:0.5rem;"><a href="products.html">Shop Devices</a> · <a href="about.html">About</a></p>
+  </footer>
+</body>
+</html>
